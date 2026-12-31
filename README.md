@@ -46,4 +46,5 @@ Environment
 
 My goal is to develop practical Linux skills and build a strong foundation for Cloud Computing, AWS and DevOps engineering.
 
-Learning by doing 
+Learning by doing
+
