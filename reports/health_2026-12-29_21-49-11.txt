@@ -1,0 +1,33 @@
+==========================================
+          DATADROP HEALTH REPORT
+==========================================
+
+Project: DataDrop
+Hostname: Prashamsas-MacBook-Air-2108.local
+Operating System: Darwin
+Generated: Tue Dec 29 21:49:12 +0545 2026
+
+--------------- METRICS -----------------
+CPU Usage:       20%
+Memory Usage:    75%
+Disk Usage:      65%
+Uptime:          21:49  up 37 days,  6:44, 2 users, load averages: 2.76 2.08 2.04
+
+-------------- THRESHOLDS ---------------
+CPU Threshold:    85%
+Memory Threshold: 85%
+Disk Threshold:   85%
+
+--------------- PROCESSES ---------------
+49665 /System/Library/  54.7  0.5
+  439 /System/Library/  20.5  0.8
+55916 /Users/prashamsa  14.2  1.3
+55926 /Users/prashamsa  12.5  3.4
+56352 /System/Applicat  12.2  0.1
+46738 /System/Library/   7.5  0.1
+
+--------------- HEALTH STATUS -----------
+System Status: HEALTHY
+Warning Count: 0
+
+==========================================
